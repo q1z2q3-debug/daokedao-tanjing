@@ -12,3 +12,11 @@ apk/assets/fonts/*.woff
 
 # PDF 中间件
 book/_print.html
+apk/versions/*.apk
+docs/dl/*.apk
+docs/apk/*.apk
+docs/downloads/*.apk
+packages/**/*.apk
+dl/*.apk
+*.tar
+backups/
