@@ -98,6 +98,7 @@ python3 apk/prepare-assets.py && bash apk/build.sh   # 离线 APK
 ## 许可
 
 [CC BY-NC-SA 4.0](LICENSE)：署名、非商业性使用、相同方式共享。
+- 代码许可：本仓 `tools/`、`scripts/`、`app/` 内的构建代码与脚本采用 [MIT 许可](LICENSE-CODE)；正文内容、注释、译文、图版仍依根级 [CC BY-NC-SA 4.0](LICENSE)。
 
 ## 商业使用
 
